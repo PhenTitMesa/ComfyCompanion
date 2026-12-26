@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> ComfyCompanion Alpha </title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Shantell+Sans:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="nav-brand" href="#index.html">ComfyCompanion</a>
+    <div class="nav-right">
+      <nav>
+        <a class="nav-link" href="#characters">Characters</a>
+        <a class="nav-link" href="#chat">Chat</a>
+        <a class="nav-link" href="#more">More</a>
+      </nav>
+      <button id="theme" type="button" aria-label="Switch to dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="characters">
+      <h1>Choose your character</h1>
+      <div class="grid">
+        <button class="card selected" data-id="kurumi_tokisaki" data-name="Kurumi Tokisaki" aria-pressed="true">
+          <img src="assets/kurumi_tokisaki/highlight.png" alt="kurumi_tokisaki" width="600" height="750">
+          <span> Kurumi <br> Tokisaki </span>
+        </button>
+        <button class="card" data-id="ichika_hoshino" data-name="Ichika Hoshino" aria-pressed="false">
+          <img src="assets/ichika_hoshino/highlight.png" alt="ichika_hoshino" width="600" height="750">
+          <span> Ichika <br> Hoshino </span>
+        </button>
+        <button class="card" data-id="agnes_tachyon" data-name="Agnes Tachyon" aria-pressed="false">
+          <img src="assets/agnes_tachyon/highlight.png" alt="agnes_tachyon" width="600" height="750">
+          <span> Agnes <br> Tachyon </span>
+        </button>
+        <button disabled class="card" data-name="Hori Kyoko" aria-pressed="false">
+          <div class="photo">Coming soon</div>
+          <span> Hori <br> Kyoko </span>
+        </button>
+        <button disabled class="card" data-name="Natsuki" aria-pressed="false">
+          <div class="photo">Coming soon</div>
+          <span> Natsuki </span>
+        </button>
+        <button disabled class="card" data-name="Horikita Suzune" aria-pressed="false">
+          <div class="photo">Coming soon</div>
+          <span> Horikita <br> Suzune </span>
+        </button>
+        <button disabled class="card" data-name="Nakano Miku" aria-pressed="false">
+          <div class="photo">Coming soon</div>
+          <span> Nakano <br> Miku </span>
+        </button>
+        <button disabled class="card" data-name="Kaori Miyazono" aria-pressed="false">
+          <div class="photo">Coming soon</div>
+          <span> Kaori <br> Miyazono</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="chat">
+      <h2>Chat</h2>
+      <div class="stage">
+        <img class="sprite" src="assets/kurumi_tokisaki/neutral.png" alt="Kurumi Tokisaki">
+        <div class="dialogue">
+          <div id="choices"></div>
+          <span id="speaker">Kurumi Tokisaki</span>
+          <div class="textbox"><p id="line" aria-live="polite"></p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="more">
+    <p>ComfyCompanion is a personal use programmed chat algorithm following with passion for immersion.</p>
+    <p>© 2026 ComfyCompanion</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

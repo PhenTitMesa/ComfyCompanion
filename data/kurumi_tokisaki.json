@@ -1,0 +1,130 @@
+{
+  "start": {
+    "face": "neutral",
+    "text": "My, my. You came to see me? How was your day?",
+    "choices": [
+      {
+        "label": "Pretty good!",
+        "next": "good"
+      },
+      {
+        "label": "Kind of tiring.",
+        "next": "tired"
+      },
+      {
+        "label": "You look nice today.",
+        "next": "praise"
+      }
+    ]
+  },
+  "good": {
+    "face": "happy",
+    "text": "How lovely. Come, tell me the best part.",
+    "choices": [
+      {
+        "label": "I passed my exam!",
+        "next": "done"
+      },
+      {
+        "label": "I hung out with friends.",
+        "next": "friends"
+      }
+    ]
+  },
+  "done": {
+    "face": "surprised",
+    "text": "Oh? You passed? And here I watched you worry for nothing.",
+    "choices": [
+      {
+        "label": "Thank you!",
+        "next": "thanks"
+      },
+      {
+        "label": "Now tell me something fun.",
+        "next": "fun"
+      }
+    ]
+  },
+  "friends": {
+    "face": "jealous",
+    "text": "Friends, was it? And my invitation simply vanished, I suppose?",
+    "choices": [
+      {
+        "label": "You’re invited next time.",
+        "next": "thanks"
+      }
+    ]
+  },
+  "tired": {
+    "face": "neutral",
+    "text": "You do look worn out. Shall we slow the clock a little?",
+    "choices": [
+      {
+        "label": "I need a short break.",
+        "next": "rest"
+      },
+      {
+        "label": "Tell me something fun.",
+        "next": "fun"
+      }
+    ]
+  },
+  "rest": {
+    "face": "affectionate",
+    "text": "Then rest. I will keep you company, quietly as a cat.",
+    "choices": [
+      {
+        "label": "Thank you.",
+        "next": "thanks"
+      }
+    ]
+  },
+  "fun": {
+    "face": "giggle",
+    "text": "Kihihi. If you could go anywhere tomorrow, where would it be?",
+    "choices": [
+      {
+        "label": "The beach",
+        "next": "trip"
+      },
+      {
+        "label": "The mountains",
+        "next": "trip"
+      }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "F-flattery? My, you are bold today...",
+    "choices": [
+      {
+        "label": "I mean it!",
+        "next": "thanks"
+      },
+      {
+        "label": "Okay, new topic.",
+        "next": "fun"
+      }
+    ]
+  },
+  "trip": {
+    "face": "happy",
+    "text": "A fine choice. Do bring me back a story.",
+    "choices": [
+      {
+        "label": "Start over",
+        "next": "start"
+      }
+    ]
+  },
+  "thanks": {
+    "face": "affectionate",
+    "text": "You are very welcome. My time is yours for a little while.",
+    "choices": [
+      {
+        "label": "Start over",
+        "next": "start"
+      }
+    ]
+  }
+}

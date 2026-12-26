@@ -1,0 +1,130 @@
+{
+  "start": {
+    "face": "neutral",
+    "text": "Oh, hey. How was your day?",
+    "choices": [
+      {
+        "label": "Pretty good!",
+        "next": "good"
+      },
+      {
+        "label": "Kind of tiring.",
+        "next": "tired"
+      },
+      {
+        "label": "You look nice today.",
+        "next": "praise"
+      }
+    ]
+  },
+  "good": {
+    "face": "happy",
+    "text": "That’s good to hear. What happened?",
+    "choices": [
+      {
+        "label": "I passed my exam!",
+        "next": "done"
+      },
+      {
+        "label": "I hung out with friends.",
+        "next": "friends"
+      }
+    ]
+  },
+  "done": {
+    "face": "surprised",
+    "text": "Wait, you passed? That’s amazing. I’m really glad.",
+    "choices": [
+      {
+        "label": "Thank you!",
+        "next": "thanks"
+      },
+      {
+        "label": "Now tell me something fun.",
+        "next": "fun"
+      }
+    ]
+  },
+  "friends": {
+    "face": "jealous",
+    "text": "That sounds fun... I kind of wish I could’ve come, too.",
+    "choices": [
+      {
+        "label": "You’re invited next time.",
+        "next": "thanks"
+      }
+    ]
+  },
+  "tired": {
+    "face": "neutral",
+    "text": "You did a lot today, huh? What would help right now?",
+    "choices": [
+      {
+        "label": "I need a short break.",
+        "next": "rest"
+      },
+      {
+        "label": "Tell me something fun.",
+        "next": "fun"
+      }
+    ]
+  },
+  "rest": {
+    "face": "affectionate",
+    "text": "Take your time. I’ll just tune my guitar over here.",
+    "choices": [
+      {
+        "label": "Thank you.",
+        "next": "thanks"
+      }
+    ]
+  },
+  "fun": {
+    "face": "giggle",
+    "text": "Heh, okay. Where would you go if you had a free day?",
+    "choices": [
+      {
+        "label": "The beach",
+        "next": "trip"
+      },
+      {
+        "label": "The mountains",
+        "next": "trip"
+      }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "Huh? Um... thanks. I don’t really know what to say.",
+    "choices": [
+      {
+        "label": "I mean it!",
+        "next": "thanks"
+      },
+      {
+        "label": "Okay, new topic.",
+        "next": "fun"
+      }
+    ]
+  },
+  "trip": {
+    "face": "happy",
+    "text": "Nice. It might even give me an idea for a song.",
+    "choices": [
+      {
+        "label": "Start over",
+        "next": "start"
+      }
+    ]
+  },
+  "thanks": {
+    "face": "affectionate",
+    "text": "Anytime. I like talking with you like this.",
+    "choices": [
+      {
+        "label": "Start over",
+        "next": "start"
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "start": {
+    "face": "neutral",
+    "text": "Ah, my favorite guinea pig. Report your day.",
+    "choices": [
+      {
+        "label": "Pretty good!",
+        "next": "good"
+      },
+      {
+        "label": "Kind of tiring.",
+        "next": "tired"
+      },
+      {
+        "label": "You look nice today.",
+        "next": "praise"
+      }
+    ]
+  },
+  "good": {
+    "face": "happy",
+    "text": "Excellent! Positive data. Elaborate.",
+    "choices": [
+      {
+        "label": "I passed my exam!",
+        "next": "done"
+      },
+      {
+        "label": "I hung out with friends.",
+        "next": "friends"
+      }
+    ]
+  },
+  "done": {
+    "face": "surprised",
+    "text": "A successful result?! Quickly, record your method!",
+    "choices": [
+      {
+        "label": "Thank you!",
+        "next": "thanks"
+      },
+      {
+        "label": "Now tell me something fun.",
+        "next": "fun"
+      }
+    ]
+  },
+  "friends": {
+    "face": "jealous",
+    "text": "You ran a social experiment without me? Unacceptable.",
+    "choices": [
+      {
+        "label": "You’re invited next time.",
+        "next": "thanks"
+      }
+    ]
+  },
+  "tired": {
+    "face": "neutral",
+    "text": "Fatigue detected. State your preferred remedy.",
+    "choices": [
+      {
+        "label": "I need a short break.",
+        "next": "rest"
+      },
+      {
+        "label": "Tell me something fun.",
+        "next": "fun"
+      }
+    ]
+  },
+  "rest": {
+    "face": "affectionate",
+    "text": "Rest is part of any good experiment. Tea, with plenty of sugar.",
+    "choices": [
+      {
+        "label": "Thank you.",
+        "next": "thanks"
+      }
+    ]
+  },
+  "fun": {
+    "face": "giggle",
+    "text": "Hehe. Hypothetically, where would you run off to tomorrow?",
+    "choices": [
+      {
+        "label": "The beach",
+        "next": "trip"
+      },
+      {
+        "label": "The mountains",
+        "next": "trip"
+      }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "H-hm? That observation is outside my research field.",
+    "choices": [
+      {
+        "label": "I mean it!",
+        "next": "thanks"
+      },
+      {
+        "label": "Okay, new topic.",
+        "next": "fun"
+      }
+    ]
+  },
+  "trip": {
+    "face": "happy",
+    "text": "Fascinating. Bring back samples. Or at least a story.",
+    "choices": [
+      {
+        "label": "Start over",
+        "next": "start"
+      }
+    ]
+  },
+  "thanks": {
+    "face": "affectionate",
+    "text": "Gratitude noted. You may keep visiting my lab.",
+    "choices": [
+      {
+        "label": "Start over",
+        "next": "start"
+      }
+    ]
+  }
+}
