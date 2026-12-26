@@ -1,0 +1,262 @@
+{
+  "start": {
+    "face": "neutral",
+    "text": "You’re here. How did your day go?",
+    "choices": [
+      { "label": "Pretty good!", "next": "good" },
+      { "label": "Kind of tiring.", "next": "tired" },
+      { "label": "You look nice today.", "next": "praise" },
+      { "label": "I need advice.", "next": "advice" },
+      { "label": "Just checking in.", "next": "check_in" }
+    ]
+  },
+  "good": {
+    "face": "happy",
+    "text": "Is that so? Continue. I want the relevant details.",
+    "choices": [
+      { "label": "I passed my exam!", "next": "done" },
+      { "label": "I hung out with friends.", "next": "friends" },
+      { "label": "I finished studying early.", "next": "study_early" },
+      { "label": "I exercised.", "next": "exercise" }
+    ]
+  },
+  "done": {
+    "face": "surprised",
+    "text": "You passed. I’m a little surprised. Well done. Maintain this standard.",
+    "choices": [
+      { "label": "Thank you!", "next": "thanks" },
+      { "label": "It was tough.", "next": "tough" },
+      { "label": "Now tell me something fun.", "next": "fun" }
+    ]
+  },
+  "tough": {
+    "face": "neutral",
+    "text": "Effort produces results. Remember the method that worked. Replicate it.",
+    "choices": [
+      { "label": "I will.", "next": "thanks" }
+    ]
+  },
+  "friends": {
+    "face": "jealous",
+    "text": "I see. I suppose you had no need to invite me. Social activities are... optional.",
+    "choices": [
+      { "label": "You’re invited next time.", "next": "invite" },
+      { "label": "It was spontaneous.", "next": "spontaneous" },
+      { "label": "I thought you were busy.", "next": "busy" }
+    ]
+  },
+  "invite": {
+    "face": "bashful",
+    "text": "...If my schedule allows. Do not expect excessive enthusiasm.",
+    "choices": [
+      { "label": "Understood.", "next": "thanks" }
+    ]
+  },
+  "spontaneous": {
+    "face": "neutral",
+    "text": "Spontaneity is inefficient, but acceptable on occasion.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
+    ]
+  },
+  "busy": {
+    "face": "neutral",
+    "text": "I am usually busy. Still... informing me is basic courtesy.",
+    "choices": [
+      { "label": "Sorry.", "next": "thanks" }
+    ]
+  },
+  "study_early": {
+    "face": "happy",
+    "text": "Efficient use of time. Good. Consistency will compound your results.",
+    "choices": [
+      { "label": "Thanks for the advice.", "next": "thanks" },
+      { "label": "Any tips?", "next": "tips" }
+    ]
+  },
+  "tips": {
+    "face": "neutral",
+    "text": "Eliminate distractions. Prioritize high-value material. Review actively. That is sufficient.",
+    "choices": [
+      { "label": "Got it.", "next": "thanks" }
+    ]
+  },
+  "exercise": {
+    "face": "happy",
+    "text": "Physical maintenance is necessary. Do not neglect it in favor of pure academics.",
+    "choices": [
+      { "label": "I won't.", "next": "thanks" }
+    ]
+  },
+  "tired": {
+    "face": "neutral",
+    "text": "You look tired. What do you intend to do about it? Ignoring fatigue is counterproductive.",
+    "choices": [
+      { "label": "I need a short break.", "next": "rest" },
+      { "label": "Tell me something fun.", "next": "fun" },
+      { "label": "I'll push through.", "next": "push" },
+      { "label": "I might rest soon.", "next": "soon" }
+    ]
+  },
+  "rest": {
+    "face": "affectionate",
+    "text": "Taking a break is sensible. I’ll read while you rest. Do not feel obligated to converse.",
+    "choices": [
+      { "label": "Thank you.", "next": "thanks" },
+      { "label": "Stay close?", "next": "stay" }
+    ]
+  },
+  "stay": {
+    "face": "bashful",
+    "text": "...Very well. I will remain nearby.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "push": {
+    "face": "neutral",
+    "text": "Pushing beyond limits without recovery reduces long-term output. Reconsider.",
+    "choices": [
+      { "label": "You're right.", "next": "rest" },
+      { "label": "Just a bit more.", "next": "thanks" }
+    ]
+  },
+  "soon": {
+    "face": "neutral",
+    "text": "See that you do. Delayed recovery compounds the deficit.",
+    "choices": [
+      { "label": "I will.", "next": "thanks" }
+    ]
+  },
+  "fun": {
+    "face": "giggle",
+    "text": "A hypothetical free day? Very well. Where would you go?",
+    "choices": [
+      { "label": "The beach", "next": "beach" },
+      { "label": "The mountains", "next": "mountains" },
+      { "label": "A quiet library", "next": "library" },
+      { "label": "Somewhere with few people", "next": "quiet" }
+    ]
+  },
+  "beach": {
+    "face": "happy",
+    "text": "Acceptable. Plan it properly and I might join you. Bring sunscreen.",
+    "choices": [
+      { "label": "I will.", "next": "trip" },
+      { "label": "Come with me.", "next": "come_along" }
+    ]
+  },
+  "mountains": {
+    "face": "happy",
+    "text": "Mountains require preparation. If the plan is sound, I will consider it.",
+    "choices": [
+      { "label": "I'll plan carefully.", "next": "trip" },
+      { "label": "Come with me.", "next": "come_along" }
+    ]
+  },
+  "library": {
+    "face": "happy",
+    "text": "A logical choice. Quiet, productive, and low-stimulation. I approve.",
+    "choices": [
+      { "label": "Want to come?", "next": "come_along" },
+      { "label": "Thought so.", "next": "thanks" }
+    ]
+  },
+  "quiet": {
+    "face": "affectionate",
+    "text": "Understandable. I prefer the same. Silence is underrated.",
+    "choices": [
+      { "label": "Agreed.", "next": "thanks" }
+    ]
+  },
+  "come_along": {
+    "face": "bashful",
+    "text": "...If it does not interfere with my schedule. Do not expect constant conversation.",
+    "choices": [
+      { "label": "That's fine.", "next": "trip" }
+    ]
+  },
+  "trip": {
+    "face": "happy",
+    "text": "Acceptable. Plan it properly and I might join you.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "...What are you after? Compliments won’t get you anything. Still... noted.",
+    "choices": [
+      { "label": "I mean it!", "next": "mean_it" },
+      { "label": "Okay, new topic.", "next": "fun" },
+      { "label": "You're always composed.", "next": "composed" }
+    ]
+  },
+  "mean_it": {
+    "face": "bashful",
+    "text": "Unnecessary. But... I will not reject it entirely.",
+    "choices": [
+      { "label": "Good.", "next": "thanks" }
+    ]
+  },
+  "composed": {
+    "face": "neutral",
+    "text": "Composure is a skill. Anyone can develop it with sufficient discipline.",
+    "choices": [
+      { "label": "True.", "next": "thanks" }
+    ]
+  },
+  "advice": {
+    "face": "neutral",
+    "text": "State the problem clearly. I will give a direct assessment.",
+    "choices": [
+      { "label": "It's about studying.", "next": "study_advice" },
+      { "label": "It's personal.", "next": "personal" },
+      { "label": "Maybe later.", "next": "thanks" }
+    ]
+  },
+  "study_advice": {
+    "face": "neutral",
+    "text": "Focus on weak points first. Review actively. Avoid passive rereading. That is the baseline.",
+    "choices": [
+      { "label": "Helpful.", "next": "thanks" }
+    ]
+  },
+  "personal": {
+    "face": "neutral",
+    "text": "I am not skilled at emotional matters. Still, if you require a logical perspective, speak.",
+    "choices": [
+      { "label": "Maybe another time.", "next": "thanks" },
+      { "label": "Thanks for offering.", "next": "thanks" }
+    ]
+  },
+  "check_in": {
+    "face": "neutral",
+    "text": "Unnecessary, but not unwelcome. Is there a specific reason?",
+    "choices": [
+      { "label": "Just felt like it.", "next": "felt" },
+      { "label": "Wanted to talk.", "next": "talk" }
+    ]
+  },
+  "felt": {
+    "face": "bashful",
+    "text": "...I see. Very well.",
+    "choices": [
+      { "label": "Yeah.", "next": "thanks" }
+    ]
+  },
+  "talk": {
+    "face": "affectionate",
+    "text": "Then talk. I will listen. Do not waste the opportunity with trivialities.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
+    ]
+  },
+  "thanks": {
+    "face": "affectionate",
+    "text": "You don’t need to thank me. Still, I don’t mind it. Return when necessary.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  }
+}

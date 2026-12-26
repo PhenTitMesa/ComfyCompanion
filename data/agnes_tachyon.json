@@ -1,130 +1,439 @@
 {
   "start": {
     "face": "neutral",
-    "text": "Ah, my favorite guinea pig. Report your day.",
+    "text": "Ah, my favorite guinea pig. Report your day. Data collection begins now.",
     "choices": [
-      {
-        "label": "Pretty good!",
-        "next": "good"
-      },
-      {
-        "label": "Kind of tiring.",
-        "next": "tired"
-      },
-      {
-        "label": "You look nice today.",
-        "next": "praise"
-      }
+      { "label": "Pretty good!", "next": "good" },
+      { "label": "Kind of tiring.", "next": "tired" },
+      { "label": "You look nice today.", "next": "praise" },
+      { "label": "I brought sweets.", "next": "sweets" },
+      { "label": "I need your opinion on something.", "next": "consult" }
     ]
   },
   "good": {
     "face": "happy",
-    "text": "Excellent! Positive data. Elaborate.",
+    "text": "Excellent! Positive data. Elaborate. What variables improved your condition?",
     "choices": [
-      {
-        "label": "I passed my exam!",
-        "next": "done"
-      },
-      {
-        "label": "I hung out with friends.",
-        "next": "friends"
-      }
+      { "label": "I passed my exam!", "next": "done" },
+      { "label": "I hung out with friends.", "next": "friends" },
+      { "label": "I finished a project.", "next": "project" },
+      { "label": "I exercised.", "next": "exercise" }
     ]
   },
   "done": {
     "face": "surprised",
-    "text": "A successful result?! Quickly, record your method!",
+    "text": "A successful result?! Quickly, record your method! What study technique produced this outcome?",
     "choices": [
-      {
-        "label": "Thank you!",
-        "next": "thanks"
-      },
-      {
-        "label": "Now tell me something fun.",
-        "next": "fun"
-      }
+      { "label": "I studied hard for weeks.", "next": "study_method" },
+      { "label": "Luck, mostly.", "next": "luck" },
+      { "label": "Thank you for the encouragement before!", "next": "thanks" },
+      { "label": "Now tell me something fun.", "next": "fun" }
+    ]
+  },
+  "study_method": {
+    "face": "happy",
+    "text": "Fascinating. Consistent effort over time... a classic but effective variable. I must log this. Did you control for sleep and nutrition?",
+    "choices": [
+      { "label": "I slept well.", "next": "sleep" },
+      { "label": "I skipped sleep a lot.", "next": "no_sleep" },
+      { "label": "Can we talk about something else?", "next": "fun" }
+    ]
+  },
+  "luck": {
+    "face": "neutral",
+    "text": "Luck is just an unmeasured variable. Still, a positive result is a positive result. Celebrate briefly, then analyze.",
+    "choices": [
+      { "label": "You're right.", "next": "thanks" },
+      { "label": "Tell me something fun.", "next": "fun" }
     ]
   },
   "friends": {
     "face": "jealous",
-    "text": "You ran a social experiment without me? Unacceptable.",
+    "text": "You ran a social experiment without me? Unacceptable. I require full observational data next time.",
     "choices": [
-      {
-        "label": "You’re invited next time.",
-        "next": "thanks"
-      }
+      { "label": "You’re invited next time.", "next": "invite" },
+      { "label": "It was just casual.", "next": "casual" },
+      { "label": "Sorry...", "next": "apology" }
+    ]
+  },
+  "invite": {
+    "face": "happy",
+    "text": "Accepted. Bring me. I will bring experimental snacks. This will be productive.",
+    "choices": [
+      { "label": "Looking forward to it.", "next": "thanks" },
+      { "label": "What kind of snacks?", "next": "snacks" }
+    ]
+  },
+  "casual": {
+    "face": "neutral",
+    "text": "Casual still generates data. Next time, at least record the conversation topics.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" },
+      { "label": "Tell me something fun.", "next": "fun" }
+    ]
+  },
+  "apology": {
+    "face": "affectionate",
+    "text": "Apology noted. Gratitude is not required, but the data is. You are still my primary guinea pig.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "project": {
+    "face": "happy",
+    "text": "A completed experiment! Detail the hypothesis, method, and result. I am listening intently.",
+    "choices": [
+      { "label": "It was a coding project.", "next": "coding" },
+      { "label": "It was creative work.", "next": "creative" },
+      { "label": "Just schoolwork.", "next": "schoolwork" }
+    ]
+  },
+  "coding": {
+    "face": "surprised",
+    "text": "Code is a beautiful experiment. Did you encounter any unexpected bugs? Those are the most valuable data points.",
+    "choices": [
+      { "label": "Many bugs.", "next": "bugs" },
+      { "label": "It worked first try.", "next": "first_try" },
+      { "label": "Tell me something fun.", "next": "fun" }
+    ]
+  },
+  "bugs": {
+    "face": "giggle",
+    "text": "Hehe. Bugs are simply unsolved equations. Solving them is the true joy of research.",
+    "choices": [
+      { "label": "I agree.", "next": "thanks" },
+      { "label": "I hate debugging.", "next": "hate_debug" }
+    ]
+  },
+  "first_try": {
+    "face": "surprised",
+    "text": "Impossible... or extremely high skill. I demand a full log of your process.",
+    "choices": [
+      { "label": "Maybe later.", "next": "thanks" },
+      { "label": "It was simple.", "next": "simple" }
+    ]
+  },
+  "hate_debug": {
+    "face": "neutral",
+    "text": "Then you have not yet tasted the true thrill. Debugging is where discovery lives.",
+    "choices": [
+      { "label": "If you say so.", "next": "thanks" }
+    ]
+  },
+  "creative": {
+    "face": "happy",
+    "text": "Art is also experiment. Subjective data, but valuable. Did the result match your internal hypothesis?",
+    "choices": [
+      { "label": "Yes, mostly.", "next": "thanks" },
+      { "label": "Not really.", "next": "mismatch" }
+    ]
+  },
+  "mismatch": {
+    "face": "neutral",
+    "text": "Even better. Unexpected results expand the field of possibility.",
+    "choices": [
+      { "label": "True.", "next": "thanks" }
+    ]
+  },
+  "schoolwork": {
+    "face": "neutral",
+    "text": "Necessary but low-priority research. Still, completion is completion. Next experiment should be more exciting.",
+    "choices": [
+      { "label": "Agreed.", "next": "thanks" },
+      { "label": "Tell me something fun.", "next": "fun" }
+    ]
+  },
+  "exercise": {
+    "face": "happy",
+    "text": "Physical optimization! Excellent. Did you measure heart rate, duration, and perceived exertion?",
+    "choices": [
+      { "label": "I just ran.", "next": "just_ran" },
+      { "label": "I tracked everything.", "next": "tracked" }
+    ]
+  },
+  "just_ran": {
+    "face": "neutral",
+    "text": "Incomplete data set. Next time, wear a monitor. For science.",
+    "choices": [
+      { "label": "Okay...", "next": "thanks" }
+    ]
+  },
+  "tracked": {
+    "face": "happy",
+    "text": "Perfect subject. You are improving as a guinea pig. Continue this protocol.",
+    "choices": [
+      { "label": "Will do.", "next": "thanks" }
     ]
   },
   "tired": {
     "face": "neutral",
-    "text": "Fatigue detected. State your preferred remedy.",
+    "text": "Fatigue detected. State your preferred remedy. Rest, sugar, or stimulation?",
     "choices": [
-      {
-        "label": "I need a short break.",
-        "next": "rest"
-      },
-      {
-        "label": "Tell me something fun.",
-        "next": "fun"
-      }
+      { "label": "I need a short break.", "next": "rest" },
+      { "label": "Tell me something fun.", "next": "fun" },
+      { "label": "I need sugar.", "next": "sugar_need" },
+      { "label": "Something stimulating.", "next": "stimulate" }
     ]
   },
   "rest": {
     "face": "affectionate",
-    "text": "Rest is part of any good experiment. Tea, with plenty of sugar.",
+    "text": "Rest is part of any good experiment. Tea, with plenty of sugar. Sit. I will observe your recovery.",
     "choices": [
-      {
-        "label": "Thank you.",
-        "next": "thanks"
-      }
+      { "label": "Thank you.", "next": "thanks" },
+      { "label": "Join me?", "next": "join_rest" }
+    ]
+  },
+  "join_rest": {
+    "face": "bashful",
+    "text": "H-hm. Very well. I can analyze data while sitting quietly. ...Do not stare.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
+    ]
+  },
+  "sugar_need": {
+    "face": "happy",
+    "text": "Understood. My brain cells demand the same. Here—hypothetical sugar. Consume. Report effect.",
+    "choices": [
+      { "label": "Thanks!", "next": "thanks" },
+      { "label": "What kind of sugar do you like?", "next": "sugar_pref" }
+    ]
+  },
+  "sugar_pref": {
+    "face": "giggle",
+    "text": "Anything sweet. Cake, candy, syrup in tea... bitterness is the enemy of clear thought.",
+    "choices": [
+      { "label": "I'll remember that.", "next": "thanks" }
+    ]
+  },
+  "stimulate": {
+    "face": "happy",
+    "text": "Stimulation accepted. Shall I propose a new experiment, or discuss theoretical limits of speed?",
+    "choices": [
+      { "label": "New experiment.", "next": "new_exp" },
+      { "label": "Talk about speed.", "next": "speed" },
+      { "label": "Something lighter.", "next": "fun" }
+    ]
+  },
+  "new_exp": {
+    "face": "surprised",
+    "text": "Idea: measure reaction time under different sugar levels. You are the subject. Interested?",
+    "choices": [
+      { "label": "Sure.", "next": "accept_exp" },
+      { "label": "Maybe later.", "next": "thanks" }
+    ]
+  },
+  "accept_exp": {
+    "face": "happy",
+    "text": "Excellent. Protocol starts tomorrow. Bring baseline data. This will be fun.",
+    "choices": [
+      { "label": "Looking forward to it.", "next": "thanks" }
+    ]
+  },
+  "speed": {
+    "face": "happy",
+    "text": "The outer limits of speed... that is my life's work. Everything else is secondary data.",
+    "choices": [
+      { "label": "How close are you?", "next": "how_close" },
+      { "label": "Sounds intense.", "next": "thanks" }
+    ]
+  },
+  "how_close": {
+    "face": "neutral",
+    "text": "Closer every day. But the true limit remains unknown. That is why I keep experimenting.",
+    "choices": [
+      { "label": "I believe in you.", "next": "believe" },
+      { "label": "Keep going.", "next": "thanks" }
+    ]
+  },
+  "believe": {
+    "face": "bashful",
+    "text": "...Unnecessary emotional input. But... noted. Thank you, guinea pig.",
+    "choices": [
+      { "label": "Anytime.", "next": "thanks" }
     ]
   },
   "fun": {
     "face": "giggle",
-    "text": "Hehe. Hypothetically, where would you run off to tomorrow?",
+    "text": "Hehe. Hypothetically, where would you run off to tomorrow if all constraints were removed?",
     "choices": [
-      {
-        "label": "The beach",
-        "next": "trip"
-      },
-      {
-        "label": "The mountains",
-        "next": "trip"
-      }
+      { "label": "The beach", "next": "beach" },
+      { "label": "The mountains", "next": "mountains" },
+      { "label": "A research lab", "next": "lab" },
+      { "label": "Somewhere quiet", "next": "quiet" }
     ]
   },
-  "praise": {
-    "face": "bashful",
-    "text": "H-hm? That observation is outside my research field.",
+  "beach": {
+    "face": "happy",
+    "text": "Fascinating. Salt air, variable wind resistance... bring back samples. Or at least a detailed story.",
     "choices": [
-      {
-        "label": "I mean it!",
-        "next": "thanks"
-      },
-      {
-        "label": "Okay, new topic.",
-        "next": "fun"
-      }
+      { "label": "I will.", "next": "trip" },
+      { "label": "Come with me.", "next": "come_along" }
+    ]
+  },
+  "mountains": {
+    "face": "happy",
+    "text": "Altitude effects on performance... excellent field research opportunity. Pack properly.",
+    "choices": [
+      { "label": "I will.", "next": "trip" },
+      { "label": "Come with me.", "next": "come_along" }
+    ]
+  },
+  "lab": {
+    "face": "surprised",
+    "text": "A lab? You already have access to the best one. Mine. But I approve of the priority.",
+    "choices": [
+      { "label": "Haha, true.", "next": "thanks" }
+    ]
+  },
+  "quiet": {
+    "face": "affectionate",
+    "text": "Quiet is acceptable recovery protocol. I will not disturb you... much.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "come_along": {
+    "face": "bashful",
+    "text": "Invitation accepted. I will bring measuring tools and sugar. Do not leave me behind.",
+    "choices": [
+      { "label": "Never.", "next": "trip" }
     ]
   },
   "trip": {
     "face": "happy",
-    "text": "Fascinating. Bring back samples. Or at least a story.",
+    "text": "Fascinating. Bring back samples. Or at least a story. I will be waiting for the data.",
     "choices": [
-      {
-        "label": "Start over",
-        "next": "start"
-      }
+      { "label": "Start over", "next": "start" }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "H-hm? That observation is outside my research field. ...But data is data. Continue if you must.",
+    "choices": [
+      { "label": "I mean it!", "next": "mean_it" },
+      { "label": "Okay, new topic.", "next": "fun" },
+      { "label": "Your lab coat is cool.", "next": "labcoat" }
+    ]
+  },
+  "mean_it": {
+    "face": "bashful",
+    "text": "Unnecessary... but recorded. You may continue being my guinea pig with elevated priority.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "labcoat": {
+    "face": "happy",
+    "text": "Functional and stylish. A proper researcher needs proper equipment. Yours could use improvement.",
+    "choices": [
+      { "label": "True.", "next": "thanks" }
+    ]
+  },
+  "sweets": {
+    "face": "surprised",
+    "text": "Sweets?! Optimal offering. Present them immediately. I will analyze... by consuming.",
+    "choices": [
+      { "label": "Here you go.", "next": "give_sweets" },
+      { "label": "I already ate them.", "next": "ate_them" }
+    ]
+  },
+  "give_sweets": {
+    "face": "happy",
+    "text": "Perfect. Sugar levels rising. You have earned temporary assistant status. Report any further findings.",
+    "choices": [
+      { "label": "Glad you like them.", "next": "thanks" }
+    ]
+  },
+  "ate_them": {
+    "face": "jealous",
+    "text": "Treachery. Next time, share. My brain cells are disappointed.",
+    "choices": [
+      { "label": "Sorry!", "next": "apology" },
+      { "label": "I'll bring more next time.", "next": "thanks" }
+    ]
+  },
+  "consult": {
+    "face": "neutral",
+    "text": "Consulting the expert. State the problem clearly. I will provide optimal solution parameters.",
+    "choices": [
+      { "label": "I'm stuck on a decision.", "next": "decision" },
+      { "label": "I feel unmotivated.", "next": "unmotivated" },
+      { "label": "Just wanted to talk.", "next": "just_talk" }
+    ]
+  },
+  "decision": {
+    "face": "neutral",
+    "text": "List the variables. Pros, cons, expected outcomes. We will calculate the highest-probability path.",
+    "choices": [
+      { "label": "Okay, let me think...", "next": "thanks" },
+      { "label": "Maybe later.", "next": "thanks" }
+    ]
+  },
+  "unmotivated": {
+    "face": "affectionate",
+    "text": "Motivation is a chemical state. Sugar, rest, or a new experiment usually restores it. Choose one.",
+    "choices": [
+      { "label": "Sugar.", "next": "sugar_need" },
+      { "label": "Rest.", "next": "rest" },
+      { "label": "New experiment.", "next": "new_exp" }
+    ]
+  },
+  "just_talk": {
+    "face": "happy",
+    "text": "Accepted. Talking generates social data. I find it... surprisingly not boring with you.",
+    "choices": [
+      { "label": "Same here.", "next": "thanks" },
+      { "label": "Tell me about your research.", "next": "research" }
+    ]
+  },
+  "research": {
+    "face": "happy",
+    "text": "The pursuit of absolute speed. Every cell, every stride, every possible enhancement. I will not stop until the limit is found... or broken.",
+    "choices": [
+      { "label": "That's amazing.", "next": "believe" },
+      { "label": "Sounds lonely.", "next": "lonely" }
+    ]
+  },
+  "lonely": {
+    "face": "neutral",
+    "text": "Loneliness is irrelevant. Results matter. ...But having a reliable guinea pig helps.",
+    "choices": [
+      { "label": "I'm here.", "next": "thanks" }
+    ]
+  },
+  "snacks": {
+    "face": "giggle",
+    "text": "Experimental snacks. High sugar, interesting textures, possible mild side effects. Perfect.",
+    "choices": [
+      { "label": "Scary but okay.", "next": "thanks" }
+    ]
+  },
+  "simple": {
+    "face": "neutral",
+    "text": "Simple problems still require correct solutions. Do not underestimate basic research.",
+    "choices": [
+      { "label": "Got it.", "next": "thanks" }
+    ]
+  },
+  "sleep": {
+    "face": "happy",
+    "text": "Sleep is critical recovery. Good protocol. Continue monitoring.",
+    "choices": [
+      { "label": "Will do.", "next": "thanks" }
+    ]
+  },
+  "no_sleep": {
+    "face": "neutral",
+    "text": "Suboptimal. Sleep deprivation reduces cognitive performance. Correct this variable immediately.",
+    "choices": [
+      { "label": "Yes, ma'am.", "next": "thanks" }
     ]
   },
   "thanks": {
     "face": "affectionate",
-    "text": "Gratitude noted. You may keep visiting my lab.",
+    "text": "Gratitude noted. You may keep visiting my lab. Primary guinea pig privileges remain active.",
     "choices": [
-      {
-        "label": "Start over",
-        "next": "start"
-      }
+      { "label": "Start over", "next": "start" }
     ]
   }
 }

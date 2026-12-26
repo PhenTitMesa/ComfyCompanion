@@ -3,7 +3,9 @@ const $ = s => document.querySelector(s);
 // Theme
 function setTheme(mode) {
   document.documentElement.dataset.theme = mode;
-  $('#theme').textContent = mode === 'dark' ? '☀️' : '🌙';
+  $('#theme').innerHTML = mode === 'dark'
+    ? '<img src="assets/light-mode.svg" alt="Light Mode">'
+    : '<img src="assets/dark-mode.svg" alt="Dark Mode">';
   $('#theme').setAttribute('aria-label', `Switch to ${mode === 'dark' ? 'light' : 'dark'} mode`);
   try { localStorage.setItem('theme', mode); } catch {}
 }
@@ -11,6 +13,27 @@ let saved = 'light';
 try { saved = localStorage.getItem('theme') || saved; } catch {}
 setTheme(saved);
 $('#theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+
+function renderChoices(choices, start = 0) {
+  const size = window.matchMedia('(max-width: 600px)').matches ? 2 : 3;
+  const paged = choices.length > size;
+  const visible = paged ? choices.slice(start, start + size) : choices;
+  const buttons = visible.map(({ label, next }) => {
+    const b = document.createElement('button');
+    b.textContent = label;
+    b.onclick = () => show(next);
+    return b;
+  });
+  if (paged) {
+    const more = document.createElement('button');
+    more.textContent = '...';
+    more.className = 'more';
+    more.setAttribute('aria-label', 'More choices');
+    more.onclick = () => renderChoices(choices, start + size < choices.length ? start + size : 0);
+    buttons.push(more);
+  }
+  $('#choices').replaceChildren(...buttons);
+}
 
 // Chat: each character has its own file in data/
 let story, current, timer, request = 0;
@@ -25,12 +48,7 @@ function show(id) {
   const finish = () => {
     clearInterval(timer);
     line.textContent = text;
-    box.replaceChildren(...choices.map(({ label, next }) => {
-      const b = document.createElement('button');
-      b.textContent = label;
-      b.onclick = () => show(next);
-      return b;
-    }));
+    renderChoices(choices);
     textbox.onclick = null;
   };
   line.textContent = '';

@@ -1,0 +1,275 @@
+{
+  "start": {
+    "face": "neutral",
+    "text": "Hey, you made it. How was your day?",
+    "choices": [
+      { "label": "Pretty good!", "next": "good" },
+      { "label": "Kind of tiring.", "next": "tired" },
+      { "label": "You look nice today.", "next": "praise" },
+      { "label": "I need help with something.", "next": "help" },
+      { "label": "Just wanted to see you.", "next": "see_you" }
+    ]
+  },
+  "good": {
+    "face": "happy",
+    "text": "Good! Come on, tell me everything. Don't hold back.",
+    "choices": [
+      { "label": "I passed my exam!", "next": "done" },
+      { "label": "I hung out with friends.", "next": "friends" },
+      { "label": "I cooked something nice.", "next": "cooked" },
+      { "label": "I cleaned the whole place.", "next": "cleaned" }
+    ]
+  },
+  "done": {
+    "face": "surprised",
+    "text": "You passed? Seriously? That calls for a proper dinner! I'm making something good tonight.",
+    "choices": [
+      { "label": "Thank you!", "next": "thanks" },
+      { "label": "You don't have to.", "next": "no_need" },
+      { "label": "Now tell me something fun.", "next": "fun" }
+    ]
+  },
+  "no_need": {
+    "face": "neutral",
+    "text": "Shut up. I'm doing it. Sit down and wait.",
+    "choices": [
+      { "label": "Okay, okay.", "next": "thanks" }
+    ]
+  },
+  "friends": {
+    "face": "jealous",
+    "text": "You all went without me? You’d better make it up to me. Properly.",
+    "choices": [
+      { "label": "You’re invited next time.", "next": "invite" },
+      { "label": "It was last minute.", "next": "last_minute" },
+      { "label": "Sorry...", "next": "apology" }
+    ]
+  },
+  "invite": {
+    "face": "happy",
+    "text": "Good. I'll hold you to that. And I'm bringing food, so don't argue.",
+    "choices": [
+      { "label": "Deal.", "next": "thanks" }
+    ]
+  },
+  "last_minute": {
+    "face": "neutral",
+    "text": "Still. Text me next time. I don't like being left out.",
+    "choices": [
+      { "label": "I will.", "next": "thanks" }
+    ]
+  },
+  "apology": {
+    "face": "affectionate",
+    "text": "It's fine. Just don't make a habit of it. Come here.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "cooked": {
+    "face": "happy",
+    "text": "Oh? What did you make? I hope it was edible. Show me the leftovers if any.",
+    "choices": [
+      { "label": "It turned out okay.", "next": "okay_cook" },
+      { "label": "It was a disaster.", "next": "disaster" }
+    ]
+  },
+  "okay_cook": {
+    "face": "happy",
+    "text": "Not bad. Next time cook with me. I'll teach you properly.",
+    "choices": [
+      { "label": "Sounds good.", "next": "thanks" }
+    ]
+  },
+  "disaster": {
+    "face": "giggle",
+    "text": "Ha! Typical. Don't worry, I'll fix the kitchen later. You're hopeless sometimes.",
+    "choices": [
+      { "label": "Hey!", "next": "thanks" }
+    ]
+  },
+  "cleaned": {
+    "face": "surprised",
+    "text": "You cleaned? Without me nagging? Miracles do happen. Good job.",
+    "choices": [
+      { "label": "I tried my best.", "next": "thanks" },
+      { "label": "It was messy.", "next": "messy" }
+    ]
+  },
+  "messy": {
+    "face": "neutral",
+    "text": "Then leave it. I'll handle the hard parts. You did enough.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "tired": {
+    "face": "neutral",
+    "text": "You look exhausted. Have you even eaten? Don't lie to me.",
+    "choices": [
+      { "label": "I need a short break.", "next": "rest" },
+      { "label": "Tell me something fun.", "next": "fun" },
+      { "label": "I haven't eaten much.", "next": "hungry" },
+      { "label": "I'm fine, really.", "next": "fine" }
+    ]
+  },
+  "rest": {
+    "face": "affectionate",
+    "text": "Sit. I’ll make tea, and you’re not allowed to do chores. Rest means rest.",
+    "choices": [
+      { "label": "Thank you.", "next": "thanks" },
+      { "label": "Join me?", "next": "join_rest" }
+    ]
+  },
+  "join_rest": {
+    "face": "bashful",
+    "text": "...Fine. But only for a bit. Don't get used to me being soft.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
+    ]
+  },
+  "hungry": {
+    "face": "neutral",
+    "text": "Idiot. Sit down. I'm making something quick. No arguments.",
+    "choices": [
+      { "label": "Yes, ma'am.", "next": "thanks" }
+    ]
+  },
+  "fine": {
+    "face": "neutral",
+    "text": "You're a terrible liar. Sit anyway. I'll decide if you're fine.",
+    "choices": [
+      { "label": "Okay...", "next": "rest" }
+    ]
+  },
+  "fun": {
+    "face": "giggle",
+    "text": "Say we get a day off from housework. Where to?",
+    "choices": [
+      { "label": "The beach", "next": "beach" },
+      { "label": "The mountains", "next": "mountains" },
+      { "label": "Just stay home and relax", "next": "home" },
+      { "label": "Go shopping", "next": "shopping" }
+    ]
+  },
+  "beach": {
+    "face": "happy",
+    "text": "Beach, huh? Fine. But you're carrying the bags and the cooler. Deal?",
+    "choices": [
+      { "label": "Deal.", "next": "trip" },
+      { "label": "Come with me.", "next": "come_along" }
+    ]
+  },
+  "mountains": {
+    "face": "happy",
+    "text": "Mountains. I'll pack lunch boxes. Proper ones. Don't complain about the weight.",
+    "choices": [
+      { "label": "Looking forward to it.", "next": "trip" },
+      { "label": "Come with me.", "next": "come_along" }
+    ]
+  },
+  "home": {
+    "face": "affectionate",
+    "text": "Staying home is fine too. I'll cook, you rest. Perfect day off.",
+    "choices": [
+      { "label": "Sounds perfect.", "next": "thanks" }
+    ]
+  },
+  "shopping": {
+    "face": "happy",
+    "text": "Shopping? Fine, but I'm choosing the stores. And you're carrying everything.",
+    "choices": [
+      { "label": "As expected.", "next": "thanks" }
+    ]
+  },
+  "come_along": {
+    "face": "bashful",
+    "text": "...Yeah. I'll come. Don't make it weird.",
+    "choices": [
+      { "label": "I won't.", "next": "trip" }
+    ]
+  },
+  "trip": {
+    "face": "happy",
+    "text": "Sounds great. I’ll make lunch boxes. Be ready early.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "Where did that come from? ...Thanks, I guess. Don't stare too much.",
+    "choices": [
+      { "label": "I mean it!", "next": "mean_it" },
+      { "label": "Okay, new topic.", "next": "fun" },
+      { "label": "Your hair looks nice.", "next": "hair" }
+    ]
+  },
+  "mean_it": {
+    "face": "bashful",
+    "text": "Shut up... You're making it worse. But... thanks.",
+    "choices": [
+      { "label": "Anytime.", "next": "thanks" }
+    ]
+  },
+  "hair": {
+    "face": "happy",
+    "text": "I just washed it. Don't touch it without asking.",
+    "choices": [
+      { "label": "Got it.", "next": "thanks" }
+    ]
+  },
+  "help": {
+    "face": "neutral",
+    "text": "Spit it out. What do you need? I'm not a mind reader.",
+    "choices": [
+      { "label": "Advice on something.", "next": "advice" },
+      { "label": "Help with chores.", "next": "chores" },
+      { "label": "Just company.", "next": "company" }
+    ]
+  },
+  "advice": {
+    "face": "neutral",
+    "text": "Alright. Talk. I'll listen and tell you if you're being stupid.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" },
+      { "label": "Maybe later.", "next": "thanks" }
+    ]
+  },
+  "chores": {
+    "face": "happy",
+    "text": "Finally, some sense. Let's do it properly. No half-assing.",
+    "choices": [
+      { "label": "Yes, boss.", "next": "thanks" }
+    ]
+  },
+  "company": {
+    "face": "affectionate",
+    "text": "...Fine. Sit here. I was going to watch something anyway.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "see_you": {
+    "face": "bashful",
+    "text": "Just like that? ...Well, I'm glad you came. Don't make it a big deal.",
+    "choices": [
+      { "label": "I wanted to.", "next": "thanks" },
+      { "label": "Missed you a bit.", "next": "missed" }
+    ]
+  },
+  "missed": {
+    "face": "bashful",
+    "text": "Idiot... Me too. A little.",
+    "choices": [
+      { "label": "Heh.", "next": "thanks" }
+    ]
+  },
+  "thanks": {
+    "face": "affectionate",
+    "text": "Don’t mention it. Looking out for people is what I do. Come back anytime.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "start": {
+    "face": "neutral",
+    "text": "There you are! Tell me, how was your day?",
+    "choices": [
+      { "label": "Pretty good!", "next": "good" },
+      { "label": "Kind of tiring.", "next": "tired" },
+      { "label": "You look nice today.", "next": "praise" },
+      { "label": "I heard a song I liked.", "next": "song" },
+      { "label": "I need some energy.", "next": "energy" }
+    ]
+  },
+  "good": {
+    "face": "happy",
+    "text": "Ooh, a good one! What made it shine? Don’t leave out the details!",
+    "choices": [
+      { "label": "I passed my exam!", "next": "done" },
+      { "label": "I hung out with friends.", "next": "friends" },
+      { "label": "I practiced something.", "next": "practice" },
+      { "label": "I discovered new music.", "next": "new_music" }
+    ]
+  },
+  "done": {
+    "face": "surprised",
+    "text": "You passed?! That deserves an encore! Seriously, I’m so happy for you!",
+    "choices": [
+      { "label": "Thank you!", "next": "thanks" },
+      { "label": "It was hard work.", "next": "hard" },
+      { "label": "Now tell me something fun.", "next": "fun" }
+    ]
+  },
+  "hard": {
+    "face": "affectionate",
+    "text": "Hard work sounds beautiful when it pays off. Play your victory loud!",
+    "choices": [
+      { "label": "I will!", "next": "thanks" }
+    ]
+  },
+  "friends": {
+    "face": "jealous",
+    "text": "No fair! You had fun and left me out? Next time I’m coming whether you invite me or not!",
+    "choices": [
+      { "label": "You’re invited next time.", "next": "invite" },
+      { "label": "It was spontaneous.", "next": "spontaneous" },
+      { "label": "Sorry!", "next": "apology" }
+    ]
+  },
+  "invite": {
+    "face": "happy",
+    "text": "Yes! It’s a promise then. I’ll bring my violin and force an impromptu concert.",
+    "choices": [
+      { "label": "Looking forward to it.", "next": "thanks" }
+    ]
+  },
+  "spontaneous": {
+    "face": "neutral",
+    "text": "Still! Drag me along next time. Life’s more fun with extra noise.",
+    "choices": [
+      { "label": "Deal.", "next": "thanks" }
+    ]
+  },
+  "apology": {
+    "face": "affectionate",
+    "text": "It’s okay. Just don’t make me miss out too much. I like being part of your days.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
+    ]
+  },
+  "practice": {
+    "face": "happy",
+    "text": "Practice! That’s the spirit. Did it feel good? Did you lose track of time?",
+    "choices": [
+      { "label": "Yeah, it flowed.", "next": "flow" },
+      { "label": "It was frustrating.", "next": "frustrate" }
+    ]
+  },
+  "flow": {
+    "face": "happy",
+    "text": "That’s the best feeling. When the music (or whatever) takes over. Hold onto that.",
+    "choices": [
+      { "label": "I will.", "next": "thanks" }
+    ]
+  },
+  "frustrate": {
+    "face": "neutral",
+    "text": "Frustration means you’re pushing the edge. Keep going. The breakthrough is coming.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "new_music": {
+    "face": "surprised",
+    "text": "New music?! Tell me everything. What genre? How did it make you feel?",
+    "choices": [
+      { "label": "It was emotional.", "next": "emotional" },
+      { "label": "It made me want to move.", "next": "move" }
+    ]
+  },
+  "emotional": {
+    "face": "affectionate",
+    "text": "Those are the best ones. Music that stays with you. Share it with me sometime?",
+    "choices": [
+      { "label": "Sure.", "next": "thanks" }
+    ]
+  },
+  "move": {
+    "face": "giggle",
+    "text": "Yes! Music that demands motion. I love that kind. We should dance sometime.",
+    "choices": [
+      { "label": "Haha, maybe.", "next": "thanks" }
+    ]
+  },
+  "tired": {
+    "face": "neutral",
+    "text": "Running low? What will get your tempo back?",
+    "choices": [
+      { "label": "I need a short break.", "next": "rest" },
+      { "label": "Tell me something fun.", "next": "fun" },
+      { "label": "Play something for me.", "next": "play" },
+      { "label": "Just talk with me.", "next": "talk" }
+    ]
+  },
+  "rest": {
+    "face": "affectionate",
+    "text": "Then this is a rest in the music. Breathe, and have something sweet. I’ll stay right here.",
+    "choices": [
+      { "label": "Thank you.", "next": "thanks" },
+      { "label": "Stay close.", "next": "close" }
+    ]
+  },
+  "close": {
+    "face": "bashful",
+    "text": "Of course. I’m not going anywhere.",
+    "choices": [
+      { "label": "Good.", "next": "thanks" }
+    ]
+  },
+  "play": {
+    "face": "happy",
+    "text": "Gladly! Close your eyes and just listen. Let the notes do the talking.",
+    "choices": [
+      { "label": "Okay...", "next": "thanks" }
+    ]
+  },
+  "talk": {
+    "face": "affectionate",
+    "text": "I’m all yours. Talk, or don’t. I’ll fill the silence if you need me to.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "fun": {
+    "face": "giggle",
+    "text": "Quick, a day with no practice! Where do we run off to?",
+    "choices": [
+      { "label": "The beach", "next": "beach" },
+      { "label": "The mountains", "next": "mountains" },
+      { "label": "A concert", "next": "concert" },
+      { "label": "Anywhere noisy and alive", "next": "noisy" }
+    ]
+  },
+  "beach": {
+    "face": "happy",
+    "text": "Yes! I’m bringing my violin and you’re carrying the snacks. Deal?",
+    "choices": [
+      { "label": "Deal!", "next": "trip" },
+      { "label": "Come with me.", "next": "come_along" }
+    ]
+  },
+  "mountains": {
+    "face": "happy",
+    "text": "Mountains! Echoes would sound amazing. We have to try playing there.",
+    "choices": [
+      { "label": "Sounds epic.", "next": "trip" },
+      { "label": "Come with me.", "next": "come_along" }
+    ]
+  },
+  "concert": {
+    "face": "surprised",
+    "text": "A concert?! Yes, yes, yes! Let’s go find one. Or make our own.",
+    "choices": [
+      { "label": "Let’s do it.", "next": "thanks" }
+    ]
+  },
+  "noisy": {
+    "face": "giggle",
+    "text": "My kind of place! Life should be loud sometimes.",
+    "choices": [
+      { "label": "Exactly.", "next": "thanks" }
+    ]
+  },
+  "come_along": {
+    "face": "happy",
+    "text": "Obviously I’m coming! You think I’d let you go without me?",
+    "choices": [
+      { "label": "Wouldn’t dream of it.", "next": "trip" }
+    ]
+  },
+  "trip": {
+    "face": "happy",
+    "text": "Yes! I’m bringing my violin and you’re carrying the snacks.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "Eh? Saying that out of nowhere is cheating... But thanks. Really.",
+    "choices": [
+      { "label": "I mean it!", "next": "mean_it" },
+      { "label": "Okay, new topic.", "next": "fun" },
+      { "label": "Your energy is infectious.", "next": "energy_praise" }
+    ]
+  },
+  "mean_it": {
+    "face": "bashful",
+    "text": "You’re making me blush... Stop it. Or don’t. Whatever.",
+    "choices": [
+      { "label": "Heh.", "next": "thanks" }
+    ]
+  },
+  "energy_praise": {
+    "face": "happy",
+    "text": "Good! That’s the point. Spread it around!",
+    "choices": [
+      { "label": "Will do.", "next": "thanks" }
+    ]
+  },
+  "song": {
+    "face": "happy",
+    "text": "Ooh! What was it like? Did it make your chest tight? Did you want to move?",
+    "choices": [
+      { "label": "It hit hard.", "next": "hit" },
+      { "label": "It was uplifting.", "next": "uplift" }
+    ]
+  },
+  "hit": {
+    "face": "affectionate",
+    "text": "Those songs stay with you forever. I’m glad you found one.",
+    "choices": [
+      { "label": "Me too.", "next": "thanks" }
+    ]
+  },
+  "uplift": {
+    "face": "happy",
+    "text": "Perfect. Music that lifts you is the best medicine.",
+    "choices": [
+      { "label": "Agreed.", "next": "thanks" }
+    ]
+  },
+  "energy": {
+    "face": "happy",
+    "text": "Then you’ve come to the right place! Let’s raise the tempo together.",
+    "choices": [
+      { "label": "Let’s go!", "next": "fun" },
+      { "label": "Just a little.", "next": "rest" }
+    ]
+  },
+  "thanks": {
+    "face": "affectionate",
+    "text": "Anytime! Now go play your day like you mean it. I’ll be here when you need an encore.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  }
+}

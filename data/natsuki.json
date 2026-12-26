@@ -1,0 +1,298 @@
+{
+  "start": {
+    "face": "neutral",
+    "text": "Oh, it’s you. Well? How was your day?",
+    "choices": [
+      { "label": "Pretty good!", "next": "good" },
+      { "label": "Kind of tiring.", "next": "tired" },
+      { "label": "You look nice today.", "next": "praise" },
+      { "label": "I brought cupcakes.", "next": "cupcakes" },
+      { "label": "I read some manga.", "next": "manga" }
+    ]
+  },
+  "good": {
+    "face": "happy",
+    "text": "Yeah? Spill it. I’m not going to guess.",
+    "choices": [
+      { "label": "I passed my exam!", "next": "done" },
+      { "label": "I hung out with friends.", "next": "friends" },
+      { "label": "I baked something.", "next": "baked" },
+      { "label": "I found a new manga.", "next": "new_manga" }
+    ]
+  },
+  "done": {
+    "face": "surprised",
+    "text": "Wait, you actually passed? I mean... of course you did. Nice work!",
+    "choices": [
+      { "label": "Thank you!", "next": "thanks" },
+      { "label": "It was tough.", "next": "tough" },
+      { "label": "Now tell me something fun.", "next": "fun" }
+    ]
+  },
+  "tough": {
+    "face": "neutral",
+    "text": "Yeah, well... you still did it. That’s what counts.",
+    "choices": [
+      { "label": "True.", "next": "thanks" }
+    ]
+  },
+  "friends": {
+    "face": "jealous",
+    "text": "Huh. Sounds fun. Not that I wanted to come or anything.",
+    "choices": [
+      { "label": "You’re invited next time.", "next": "invite" },
+      { "label": "It was last minute.", "next": "last_minute" },
+      { "label": "I missed you a bit.", "next": "missed" }
+    ]
+  },
+  "invite": {
+    "face": "bashful",
+    "text": "W-whatever. I’ll think about it. Don’t make it weird.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
+    ]
+  },
+  "last_minute": {
+    "face": "neutral",
+    "text": "Still could’ve texted. Just saying.",
+    "choices": [
+      { "label": "Next time.", "next": "thanks" }
+    ]
+  },
+  "missed": {
+    "face": "bashful",
+    "text": "D-don’t say stuff like that so casually!",
+    "choices": [
+      { "label": "Sorry.", "next": "thanks" }
+    ]
+  },
+  "baked": {
+    "face": "happy",
+    "text": "You baked? What did you make? Was it any good?",
+    "choices": [
+      { "label": "Cupcakes.", "next": "cupcakes" },
+      { "label": "Something simple.", "next": "simple_bake" },
+      { "label": "It failed.", "next": "failed" }
+    ]
+  },
+  "simple_bake": {
+    "face": "neutral",
+    "text": "Simple is fine. As long as it tastes okay.",
+    "choices": [
+      { "label": "It did.", "next": "thanks" }
+    ]
+  },
+  "failed": {
+    "face": "giggle",
+    "text": "Ha! Classic. Don’t worry, I’ve had plenty of disasters too.",
+    "choices": [
+      { "label": "Really?", "next": "thanks" }
+    ]
+  },
+  "new_manga": {
+    "face": "happy",
+    "text": "New manga?! What kind? Don’t hold out on me.",
+    "choices": [
+      { "label": "Slice of life.", "next": "slice" },
+      { "label": "Action.", "next": "action" },
+      { "label": "I’ll show you later.", "next": "thanks" }
+    ]
+  },
+  "slice": {
+    "face": "happy",
+    "text": "Those are the best. Soft and cozy. Good taste.",
+    "choices": [
+      { "label": "I know.", "next": "thanks" }
+    ]
+  },
+  "action": {
+    "face": "neutral",
+    "text": "Action’s fine too. As long as the characters aren’t boring.",
+    "choices": [
+      { "label": "True.", "next": "thanks" }
+    ]
+  },
+  "tired": {
+    "face": "neutral",
+    "text": "You look wiped. What do you need?",
+    "choices": [
+      { "label": "I need a short break.", "next": "rest" },
+      { "label": "Tell me something fun.", "next": "fun" },
+      { "label": "Something sweet.", "next": "sweet" },
+      { "label": "Just company.", "next": "company" }
+    ]
+  },
+  "rest": {
+    "face": "affectionate",
+    "text": "Fine, sit down. I saved you a cupcake. Don’t make it weird.",
+    "choices": [
+      { "label": "Thank you.", "next": "thanks" },
+      { "label": "Share with me?", "next": "share" }
+    ]
+  },
+  "share": {
+    "face": "bashful",
+    "text": "I-I guess. Just half. And no comments.",
+    "choices": [
+      { "label": "Deal.", "next": "thanks" }
+    ]
+  },
+  "sweet": {
+    "face": "happy",
+    "text": "I’ve got cupcakes. Here. Eat it before I change my mind.",
+    "choices": [
+      { "label": "Thanks!", "next": "thanks" }
+    ]
+  },
+  "company": {
+    "face": "affectionate",
+    "text": "...Whatever. I can sit here for a bit. Don’t expect conversation.",
+    "choices": [
+      { "label": "That’s fine.", "next": "thanks" }
+    ]
+  },
+  "fun": {
+    "face": "giggle",
+    "text": "Okay, pretend we’ve got a free day. Where are we going?",
+    "choices": [
+      { "label": "The beach", "next": "beach" },
+      { "label": "The mountains", "next": "mountains" },
+      { "label": "A manga cafe", "next": "manga_cafe" },
+      { "label": "Somewhere with good dessert", "next": "dessert" }
+    ]
+  },
+  "beach": {
+    "face": "happy",
+    "text": "Not bad! I’m packing snacks and manga. You’re carrying the bag.",
+    "choices": [
+      { "label": "Come with me.", "next": "come_along" },
+      { "label": "Fine.", "next": "trip" }
+    ]
+  },
+  "mountains": {
+    "face": "happy",
+    "text": "Mountains, huh? As long as there’s a place to sit and read.",
+    "choices": [
+      { "label": "Come with me.", "next": "come_along" },
+      { "label": "There will be.", "next": "trip" }
+    ]
+  },
+  "manga_cafe": {
+    "face": "surprised",
+    "text": "A manga cafe?! Yes. Why didn’t I think of that first?",
+    "choices": [
+      { "label": "Let’s go soon.", "next": "come_along" }
+    ]
+  },
+  "dessert": {
+    "face": "happy",
+    "text": "Now you’re talking. Good dessert is non-negotiable.",
+    "choices": [
+      { "label": "Obviously.", "next": "thanks" }
+    ]
+  },
+  "come_along": {
+    "face": "bashful",
+    "text": "F-fine. But only because I want to. Not because you asked.",
+    "choices": [
+      { "label": "Sure.", "next": "trip" }
+    ]
+  },
+  "trip": {
+    "face": "happy",
+    "text": "Not bad! I’m packing snacks and manga.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "Wh-what? Don’t just say stuff like that!",
+    "choices": [
+      { "label": "I mean it!", "next": "mean_it" },
+      { "label": "Okay, new topic.", "next": "fun" },
+      { "label": "You’re cute.", "next": "cute" }
+    ]
+  },
+  "mean_it": {
+    "face": "bashful",
+    "text": "S-stop it... You’re making it worse.",
+    "choices": [
+      { "label": "Okay, okay.", "next": "thanks" }
+    ]
+  },
+  "cute": {
+    "face": "surprised",
+    "text": "I am NOT cute! Take that back!",
+    "choices": [
+      { "label": "No.", "next": "no" },
+      { "label": "Fine.", "next": "thanks" }
+    ]
+  },
+  "no": {
+    "face": "bashful",
+    "text": "You...! Whatever! Just shut up.",
+    "choices": [
+      { "label": "Heh.", "next": "thanks" }
+    ]
+  },
+  "cupcakes": {
+    "face": "surprised",
+    "text": "Cupcakes?! Real ones? Hand them over. Now.",
+    "choices": [
+      { "label": "Here.", "next": "give" },
+      { "label": "I already ate them.", "next": "ate" }
+    ]
+  },
+  "give": {
+    "face": "happy",
+    "text": "These look decent. ...Thanks. Don’t expect me to say it twice.",
+    "choices": [
+      { "label": "You’re welcome.", "next": "thanks" }
+    ]
+  },
+  "ate": {
+    "face": "jealous",
+    "text": "You ate them without me?! Unbelievable.",
+    "choices": [
+      { "label": "Sorry!", "next": "apology" },
+      { "label": "I’ll bring more.", "next": "thanks" }
+    ]
+  },
+  "apology": {
+    "face": "neutral",
+    "text": "You better. Next time, share.",
+    "choices": [
+      { "label": "I will.", "next": "thanks" }
+    ]
+  },
+  "manga": {
+    "face": "happy",
+    "text": "Oh yeah? Which one? Don’t tell me it was some boring series.",
+    "choices": [
+      { "label": "A good one.", "next": "good_manga" },
+      { "label": "I’m still deciding.", "next": "deciding" }
+    ]
+  },
+  "good_manga": {
+    "face": "happy",
+    "text": "Then recommend it later. I need new material.",
+    "choices": [
+      { "label": "Will do.", "next": "thanks" }
+    ]
+  },
+  "deciding": {
+    "face": "neutral",
+    "text": "Take your time. Bad manga is worse than no manga.",
+    "choices": [
+      { "label": "True.", "next": "thanks" }
+    ]
+  },
+  "thanks": {
+    "face": "affectionate",
+    "text": "Whatever... I’m glad you came by. There, I said it. Don’t make a big deal.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  }
+}

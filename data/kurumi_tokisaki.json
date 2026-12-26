@@ -3,128 +3,275 @@
     "face": "neutral",
     "text": "My, my. You came to see me? How was your day?",
     "choices": [
-      {
-        "label": "Pretty good!",
-        "next": "good"
-      },
-      {
-        "label": "Kind of tiring.",
-        "next": "tired"
-      },
-      {
-        "label": "You look nice today.",
-        "next": "praise"
-      }
+      { "label": "Pretty good!", "next": "good" },
+      { "label": "Kind of tiring.", "next": "tired" },
+      { "label": "You look nice today.", "next": "praise" },
+      { "label": "I saw a cat earlier.", "next": "cat" },
+      { "label": "I have a question about time.", "next": "time" }
     ]
   },
   "good": {
     "face": "happy",
-    "text": "How lovely. Come, tell me the best part.",
+    "text": "How lovely. Come, tell me the best part. I want to hear every detail.",
     "choices": [
-      {
-        "label": "I passed my exam!",
-        "next": "done"
-      },
-      {
-        "label": "I hung out with friends.",
-        "next": "friends"
-      }
+      { "label": "I passed my exam!", "next": "done" },
+      { "label": "I hung out with friends.", "next": "friends" },
+      { "label": "I had a quiet day.", "next": "quiet" },
+      { "label": "Something unexpected happened.", "next": "unexpected" }
     ]
   },
   "done": {
     "face": "surprised",
-    "text": "Oh? You passed? And here I watched you worry for nothing.",
+    "text": "Oh? You passed? And here I watched you worry for nothing. Kihihi, how cute.",
     "choices": [
-      {
-        "label": "Thank you!",
-        "next": "thanks"
-      },
-      {
-        "label": "Now tell me something fun.",
-        "next": "fun"
-      }
+      { "label": "Thank you!", "next": "thanks" },
+      { "label": "I was nervous.", "next": "nervous" },
+      { "label": "Now tell me something fun.", "next": "fun" }
+    ]
+  },
+  "nervous": {
+    "face": "affectionate",
+    "text": "Nervousness is temporary. Results are permanent. You did well.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
     ]
   },
   "friends": {
     "face": "jealous",
-    "text": "Friends, was it? And my invitation simply vanished, I suppose?",
+    "text": "Friends, was it? And my invitation simply vanished, I suppose? How cruel.",
     "choices": [
-      {
-        "label": "You’re invited next time.",
-        "next": "thanks"
-      }
+      { "label": "You’re invited next time.", "next": "invite" },
+      { "label": "It was spontaneous.", "next": "spontaneous" },
+      { "label": "I thought of you.", "next": "thought" }
+    ]
+  },
+  "invite": {
+    "face": "happy",
+    "text": "How gracious. I accept. Do try not to bore me.",
+    "choices": [
+      { "label": "I’ll try.", "next": "thanks" }
+    ]
+  },
+  "spontaneous": {
+    "face": "neutral",
+    "text": "Spontaneity has its charms... but next time, include me. I insist.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
+    ]
+  },
+  "thought": {
+    "face": "bashful",
+    "text": "Did you now? ...How sweet of you. I shall remember that.",
+    "choices": [
+      { "label": "Good.", "next": "thanks" }
+    ]
+  },
+  "quiet": {
+    "face": "affectionate",
+    "text": "A quiet day can be the most precious. Time slows in pleasant ways.",
+    "choices": [
+      { "label": "It was nice.", "next": "thanks" }
+    ]
+  },
+  "unexpected": {
+    "face": "giggle",
+    "text": "Unexpected? Kihihi. Those are the most interesting moments. Do tell.",
+    "choices": [
+      { "label": "Maybe later.", "next": "thanks" },
+      { "label": "It was funny.", "next": "funny" }
+    ]
+  },
+  "funny": {
+    "face": "happy",
+    "text": "Good. Laughter is a fine use of time.",
+    "choices": [
+      { "label": "Agreed.", "next": "thanks" }
     ]
   },
   "tired": {
     "face": "neutral",
     "text": "You do look worn out. Shall we slow the clock a little?",
     "choices": [
-      {
-        "label": "I need a short break.",
-        "next": "rest"
-      },
-      {
-        "label": "Tell me something fun.",
-        "next": "fun"
-      }
+      { "label": "I need a short break.", "next": "rest" },
+      { "label": "Tell me something fun.", "next": "fun" },
+      { "label": "Just stay with me.", "next": "stay" },
+      { "label": "Distract me.", "next": "distract" }
     ]
   },
   "rest": {
     "face": "affectionate",
-    "text": "Then rest. I will keep you company, quietly as a cat.",
+    "text": "Then rest. I will keep you company, quietly as a cat. No one will disturb us.",
     "choices": [
-      {
-        "label": "Thank you.",
-        "next": "thanks"
-      }
+      { "label": "Thank you.", "next": "thanks" },
+      { "label": "Closer?", "next": "closer" }
+    ]
+  },
+  "closer": {
+    "face": "bashful",
+    "text": "...Very well. Just this once.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "stay": {
+    "face": "affectionate",
+    "text": "Of course. My time is yours for a little while.",
+    "choices": [
+      { "label": "Appreciate it.", "next": "thanks" }
+    ]
+  },
+  "distract": {
+    "face": "giggle",
+    "text": "Kihihi. Shall I tell you a story about time? Or about cats?",
+    "choices": [
+      { "label": "Cats.", "next": "cat" },
+      { "label": "Time.", "next": "time" },
+      { "label": "Something else.", "next": "fun" }
     ]
   },
   "fun": {
     "face": "giggle",
     "text": "Kihihi. If you could go anywhere tomorrow, where would it be?",
     "choices": [
-      {
-        "label": "The beach",
-        "next": "trip"
-      },
-      {
-        "label": "The mountains",
-        "next": "trip"
-      }
+      { "label": "The beach", "next": "beach" },
+      { "label": "The mountains", "next": "mountains" },
+      { "label": "A place out of time", "next": "out_of_time" },
+      { "label": "Somewhere with cats", "next": "cats_place" }
     ]
   },
-  "praise": {
-    "face": "bashful",
-    "text": "F-flattery? My, you are bold today...",
+  "beach": {
+    "face": "happy",
+    "text": "A fine choice. Do bring me back a story. Or better yet, take me with you.",
     "choices": [
-      {
-        "label": "I mean it!",
-        "next": "thanks"
-      },
-      {
-        "label": "Okay, new topic.",
-        "next": "fun"
-      }
+      { "label": "Come with me.", "next": "come_along" },
+      { "label": "I will.", "next": "trip" }
+    ]
+  },
+  "mountains": {
+    "face": "happy",
+    "text": "Mountains... time feels different at high altitude. Intriguing.",
+    "choices": [
+      { "label": "Come with me.", "next": "come_along" },
+      { "label": "True.", "next": "trip" }
+    ]
+  },
+  "out_of_time": {
+    "face": "surprised",
+    "text": "Out of time? How ambitious. Perhaps I can arrange something... hypothetically.",
+    "choices": [
+      { "label": "I’d like that.", "next": "thanks" }
+    ]
+  },
+  "cats_place": {
+    "face": "happy",
+    "text": "A place with cats? Now you are speaking my language. Take me there.",
+    "choices": [
+      { "label": "Gladly.", "next": "come_along" }
+    ]
+  },
+  "come_along": {
+    "face": "bashful",
+    "text": "How bold. Very well. I shall accompany you... for a while.",
+    "choices": [
+      { "label": "Perfect.", "next": "trip" }
     ]
   },
   "trip": {
     "face": "happy",
     "text": "A fine choice. Do bring me back a story.",
     "choices": [
-      {
-        "label": "Start over",
-        "next": "start"
-      }
+      { "label": "Start over", "next": "start" }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "F-flattery? My, you are bold today... Continue, if you insist.",
+    "choices": [
+      { "label": "I mean it!", "next": "mean_it" },
+      { "label": "Okay, new topic.", "next": "fun" },
+      { "label": "Your eyes are striking.", "next": "eyes" }
+    ]
+  },
+  "mean_it": {
+    "face": "bashful",
+    "text": "You... truly know how to unsettle me. How unfair.",
+    "choices": [
+      { "label": "Heh.", "next": "thanks" }
+    ]
+  },
+  "eyes": {
+    "face": "giggle",
+    "text": "Kihihi. Most people find them unsettling. You are unusual.",
+    "choices": [
+      { "label": "I like them.", "next": "thanks" }
+    ]
+  },
+  "cat": {
+    "face": "happy",
+    "text": "A cat? Tell me everything. Was it soft? Did it allow you to approach?",
+    "choices": [
+      { "label": "It was friendly.", "next": "friendly_cat" },
+      { "label": "It ran away.", "next": "ran" },
+      { "label": "I fed it.", "next": "fed" }
+    ]
+  },
+  "friendly_cat": {
+    "face": "affectionate",
+    "text": "How wonderful. Cats choose their people carefully. You must be special.",
+    "choices": [
+      { "label": "Maybe.", "next": "thanks" }
+    ]
+  },
+  "ran": {
+    "face": "neutral",
+    "text": "A pity. Some take time to trust. Like certain spirits I know.",
+    "choices": [
+      { "label": "True.", "next": "thanks" }
+    ]
+  },
+  "fed": {
+    "face": "happy",
+    "text": "Kindness to cats is never wasted. I approve wholeheartedly.",
+    "choices": [
+      { "label": "Good to know.", "next": "thanks" }
+    ]
+  },
+  "time": {
+    "face": "neutral",
+    "text": "Time? A dangerous topic. What do you wish to know?",
+    "choices": [
+      { "label": "Can it be controlled?", "next": "control" },
+      { "label": "Do you ever wish to reverse it?", "next": "reverse" },
+      { "label": "Just curious.", "next": "curious" }
+    ]
+  },
+  "control": {
+    "face": "giggle",
+    "text": "Kihihi. Some can. Most cannot. Which would you prefer to be?",
+    "choices": [
+      { "label": "I’d rather not know.", "next": "thanks" },
+      { "label": "Interesting.", "next": "thanks" }
+    ]
+  },
+  "reverse": {
+    "face": "neutral",
+    "text": "Often. But every reversal has a cost. Remember that.",
+    "choices": [
+      { "label": "I will.", "next": "thanks" }
+    ]
+  },
+  "curious": {
+    "face": "affectionate",
+    "text": "Curiosity is healthy... in moderation. Ask carefully.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
     ]
   },
   "thanks": {
     "face": "affectionate",
-    "text": "You are very welcome. My time is yours for a little while.",
+    "text": "You are very welcome. My time is yours for a little while. Do not waste it.",
     "choices": [
-      {
-        "label": "Start over",
-        "next": "start"
-      }
+      { "label": "Start over", "next": "start" }
     ]
   }
 }

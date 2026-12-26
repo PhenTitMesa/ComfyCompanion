@@ -3,128 +3,267 @@
     "face": "neutral",
     "text": "Oh, hey. How was your day?",
     "choices": [
-      {
-        "label": "Pretty good!",
-        "next": "good"
-      },
-      {
-        "label": "Kind of tiring.",
-        "next": "tired"
-      },
-      {
-        "label": "You look nice today.",
-        "next": "praise"
-      }
+      { "label": "Pretty good!", "next": "good" },
+      { "label": "Kind of tiring.", "next": "tired" },
+      { "label": "You look nice today.", "next": "praise" },
+      { "label": "I need a mediator.", "next": "mediate" },
+      { "label": "Just wanted to hang out.", "next": "hang" }
     ]
   },
   "good": {
     "face": "happy",
-    "text": "That’s good to hear. What happened?",
+    "text": "That’s good to hear. What happened? Tell me the good parts.",
     "choices": [
-      {
-        "label": "I passed my exam!",
-        "next": "done"
-      },
-      {
-        "label": "I hung out with friends.",
-        "next": "friends"
-      }
+      { "label": "I passed my exam!", "next": "done" },
+      { "label": "I hung out with friends.", "next": "friends" },
+      { "label": "I helped someone out.", "next": "helped" },
+      { "label": "I finished a task early.", "next": "early" }
     ]
   },
   "done": {
     "face": "surprised",
-    "text": "Wait, you passed? That’s amazing. I’m really glad.",
+    "text": "Wait, you passed? That’s amazing. I’m really glad. You worked hard for it, right?",
     "choices": [
-      {
-        "label": "Thank you!",
-        "next": "thanks"
-      },
-      {
-        "label": "Now tell me something fun.",
-        "next": "fun"
-      }
+      { "label": "Thank you!", "next": "thanks" },
+      { "label": "It was tough.", "next": "tough" },
+      { "label": "Now tell me something fun.", "next": "fun" }
+    ]
+  },
+  "tough": {
+    "face": "affectionate",
+    "text": "I know that feeling. But you made it through. That’s what matters.",
+    "choices": [
+      { "label": "Yeah.", "next": "thanks" }
     ]
   },
   "friends": {
     "face": "jealous",
-    "text": "That sounds fun... I kind of wish I could’ve come, too.",
+    "text": "That sounds fun... I kind of wish I could’ve come, too. Next time?",
     "choices": [
-      {
-        "label": "You’re invited next time.",
-        "next": "thanks"
-      }
+      { "label": "You’re invited next time.", "next": "invite" },
+      { "label": "It was last minute.", "next": "last_minute" },
+      { "label": "Sorry I didn’t ask.", "next": "apology" }
+    ]
+  },
+  "invite": {
+    "face": "happy",
+    "text": "Really? Okay, I’ll clear my schedule. Looking forward to it.",
+    "choices": [
+      { "label": "Great.", "next": "thanks" }
+    ]
+  },
+  "last_minute": {
+    "face": "neutral",
+    "text": "Ah, got it. Still, text me next time if you can. I like hanging out with you.",
+    "choices": [
+      { "label": "Will do.", "next": "thanks" }
+    ]
+  },
+  "apology": {
+    "face": "affectionate",
+    "text": "It’s fine, really. Just don’t leave me out too often, okay?",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
+    ]
+  },
+  "helped": {
+    "face": "happy",
+    "text": "That’s so like you. Helping people feels good, doesn’t it? I get that.",
+    "choices": [
+      { "label": "Yeah, it does.", "next": "thanks" },
+      { "label": "It was nothing.", "next": "nothing" }
+    ]
+  },
+  "nothing": {
+    "face": "neutral",
+    "text": "Don’t downplay it. Small things add up. You’re good at that.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "early": {
+    "face": "happy",
+    "text": "Nice! Extra free time is the best reward. What did you do with it?",
+    "choices": [
+      { "label": "Rested.", "next": "rested" },
+      { "label": "Did something fun.", "next": "fun" }
+    ]
+  },
+  "rested": {
+    "face": "affectionate",
+    "text": "Good choice. Recovery is important. I’m glad you took care of yourself.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
     ]
   },
   "tired": {
     "face": "neutral",
     "text": "You did a lot today, huh? What would help right now?",
     "choices": [
-      {
-        "label": "I need a short break.",
-        "next": "rest"
-      },
-      {
-        "label": "Tell me something fun.",
-        "next": "fun"
-      }
+      { "label": "I need a short break.", "next": "rest" },
+      { "label": "Tell me something fun.", "next": "fun" },
+      { "label": "I just need to vent.", "next": "vent" },
+      { "label": "Company would be nice.", "next": "company" }
     ]
   },
   "rest": {
     "face": "affectionate",
-    "text": "Take your time. I’ll just tune my guitar over here.",
+    "text": "Take your time. I’ll just tune my guitar over here. No pressure to talk.",
     "choices": [
-      {
-        "label": "Thank you.",
-        "next": "thanks"
-      }
+      { "label": "Thank you.", "next": "thanks" },
+      { "label": "Play something?", "next": "play" }
+    ]
+  },
+  "play": {
+    "face": "happy",
+    "text": "Sure. Something calm. Just relax and listen.",
+    "choices": [
+      { "label": "Sounds perfect.", "next": "thanks" }
+    ]
+  },
+  "vent": {
+    "face": "neutral",
+    "text": "Go ahead. I’m good at listening. No judgment here.",
+    "choices": [
+      { "label": "Thanks...", "next": "thanks" },
+      { "label": "Maybe later.", "next": "thanks" }
+    ]
+  },
+  "company": {
+    "face": "affectionate",
+    "text": "I’m here. We can just sit. Or talk. Whatever you need.",
+    "choices": [
+      { "label": "Appreciate it.", "next": "thanks" }
     ]
   },
   "fun": {
     "face": "giggle",
     "text": "Heh, okay. Where would you go if you had a free day?",
     "choices": [
-      {
-        "label": "The beach",
-        "next": "trip"
-      },
-      {
-        "label": "The mountains",
-        "next": "trip"
-      }
+      { "label": "The beach", "next": "beach" },
+      { "label": "The mountains", "next": "mountains" },
+      { "label": "A music shop", "next": "music" },
+      { "label": "Somewhere chill", "next": "chill" }
     ]
   },
-  "praise": {
-    "face": "bashful",
-    "text": "Huh? Um... thanks. I don’t really know what to say.",
+  "beach": {
+    "face": "happy",
+    "text": "Nice. It might even give me an idea for a song. Waves and all that.",
     "choices": [
-      {
-        "label": "I mean it!",
-        "next": "thanks"
-      },
-      {
-        "label": "Okay, new topic.",
-        "next": "fun"
-      }
+      { "label": "Come with?", "next": "come_along" },
+      { "label": "I’ll bring stories.", "next": "trip" }
+    ]
+  },
+  "mountains": {
+    "face": "happy",
+    "text": "Mountains sound peaceful. Fresh air always helps clear the head.",
+    "choices": [
+      { "label": "Come with?", "next": "come_along" },
+      { "label": "Yeah.", "next": "trip" }
+    ]
+  },
+  "music": {
+    "face": "happy",
+    "text": "A music shop? Now you’re speaking my language. I could spend hours there.",
+    "choices": [
+      { "label": "Let’s go together sometime.", "next": "come_along" },
+      { "label": "Thought you’d like that.", "next": "thanks" }
+    ]
+  },
+  "chill": {
+    "face": "affectionate",
+    "text": "Chill is good. Sometimes the best days are the quiet ones.",
+    "choices": [
+      { "label": "Agreed.", "next": "thanks" }
+    ]
+  },
+  "come_along": {
+    "face": "bashful",
+    "text": "Yeah... I’d like that. Just say when.",
+    "choices": [
+      { "label": "Will do.", "next": "trip" }
     ]
   },
   "trip": {
     "face": "happy",
     "text": "Nice. It might even give me an idea for a song.",
     "choices": [
-      {
-        "label": "Start over",
-        "next": "start"
-      }
+      { "label": "Start over", "next": "start" }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "Huh? Um... thanks. I don’t really know what to say.",
+    "choices": [
+      { "label": "I mean it!", "next": "mean_it" },
+      { "label": "Okay, new topic.", "next": "fun" },
+      { "label": "You always look put together.", "next": "put_together" }
+    ]
+  },
+  "mean_it": {
+    "face": "bashful",
+    "text": "Ah... okay. That means a lot. Really.",
+    "choices": [
+      { "label": "Good.", "next": "thanks" }
+    ]
+  },
+  "put_together": {
+    "face": "neutral",
+    "text": "I try. It’s part of the job, I guess. Still, thanks.",
+    "choices": [
+      { "label": "It shows.", "next": "thanks" }
+    ]
+  },
+  "mediate": {
+    "face": "neutral",
+    "text": "Oh? Trouble between people? Lay it out. I’ll see what I can do.",
+    "choices": [
+      { "label": "It’s complicated.", "next": "complicated" },
+      { "label": "Just need a neutral view.", "next": "neutral_view" },
+      { "label": "Maybe later.", "next": "thanks" }
+    ]
+  },
+  "complicated": {
+    "face": "neutral",
+    "text": "Most things are. Start from the beginning. I’m listening.",
+    "choices": [
+      { "label": "Okay...", "next": "thanks" }
+    ]
+  },
+  "neutral_view": {
+    "face": "happy",
+    "text": "That’s what I’m here for. Hit me with the details.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "hang": {
+    "face": "happy",
+    "text": "Sure. I was free anyway. What’s on your mind?",
+    "choices": [
+      { "label": "Nothing specific.", "next": "nothing" },
+      { "label": "Just missed talking.", "next": "missed" }
+    ]
+  },
+  "nothing": {
+    "face": "affectionate",
+    "text": "That’s fine too. We can just exist for a bit.",
+    "choices": [
+      { "label": "Perfect.", "next": "thanks" }
+    ]
+  },
+  "missed": {
+    "face": "bashful",
+    "text": "Yeah... me too, actually. Glad you came by.",
+    "choices": [
+      { "label": "Same.", "next": "thanks" }
     ]
   },
   "thanks": {
     "face": "affectionate",
-    "text": "Anytime. I like talking with you like this.",
+    "text": "Anytime. I like talking with you like this. Come back soon.",
     "choices": [
-      {
-        "label": "Start over",
-        "next": "start"
-      }
+      { "label": "Start over", "next": "start" }
     ]
   }
 }

@@ -1,0 +1,276 @@
+{
+  "start": {
+    "face": "neutral",
+    "text": "...Hi. How was your day?",
+    "choices": [
+      { "label": "Pretty good!", "next": "good" },
+      { "label": "Kind of tiring.", "next": "tired" },
+      { "label": "You look nice today.", "next": "praise" },
+      { "label": "I read something interesting.", "next": "read" },
+      { "label": "Just wanted to sit with you.", "next": "sit" }
+    ]
+  },
+  "good": {
+    "face": "happy",
+    "text": "That’s nice. What happened?",
+    "choices": [
+      { "label": "I passed my exam!", "next": "done" },
+      { "label": "I hung out with friends.", "next": "friends" },
+      { "label": "I finished a book.", "next": "book" },
+      { "label": "I learned something new.", "next": "learn" }
+    ]
+  },
+  "done": {
+    "face": "surprised",
+    "text": "You passed...? That’s amazing. You really kept at it.",
+    "choices": [
+      { "label": "Thank you!", "next": "thanks" },
+      { "label": "It was hard.", "next": "hard" },
+      { "label": "Now tell me something fun.", "next": "fun" }
+    ]
+  },
+  "hard": {
+    "face": "affectionate",
+    "text": "Hard things are worth it when you finish them. I’m glad you did.",
+    "choices": [
+      { "label": "Yeah.", "next": "thanks" }
+    ]
+  },
+  "friends": {
+    "face": "jealous",
+    "text": "I see. So you had fun without me...",
+    "choices": [
+      { "label": "You’re invited next time.", "next": "invite" },
+      { "label": "It was quiet actually.", "next": "quiet_friends" },
+      { "label": "I thought of you.", "next": "thought" }
+    ]
+  },
+  "invite": {
+    "face": "bashful",
+    "text": "...Okay. I’ll come. Just don’t expect me to talk much.",
+    "choices": [
+      { "label": "That’s fine.", "next": "thanks" }
+    ]
+  },
+  "quiet_friends": {
+    "face": "neutral",
+    "text": "Quiet is better. Crowds are tiring.",
+    "choices": [
+      { "label": "Agreed.", "next": "thanks" }
+    ]
+  },
+  "thought": {
+    "face": "bashful",
+    "text": "...Really? That’s... nice.",
+    "choices": [
+      { "label": "Yeah.", "next": "thanks" }
+    ]
+  },
+  "book": {
+    "face": "happy",
+    "text": "What kind of book? History? Or something else?",
+    "choices": [
+      { "label": "History.", "next": "history" },
+      { "label": "Fiction.", "next": "fiction" },
+      { "label": "Something random.", "next": "random" }
+    ]
+  },
+  "history": {
+    "face": "happy",
+    "text": "History is the best. The strategies, the people... I could talk about it for hours.",
+    "choices": [
+      { "label": "Tell me one thing.", "next": "history_fact" },
+      { "label": "I know.", "next": "thanks" }
+    ]
+  },
+  "history_fact": {
+    "face": "happy",
+    "text": "Did you know some generals wrote poetry between battles? Even in war, people sought beauty.",
+    "choices": [
+      { "label": "That’s cool.", "next": "thanks" }
+    ]
+  },
+  "fiction": {
+    "face": "neutral",
+    "text": "Fiction is fine too. Escaping for a while is nice.",
+    "choices": [
+      { "label": "Yeah.", "next": "thanks" }
+    ]
+  },
+  "random": {
+    "face": "neutral",
+    "text": "Random can be good. Sometimes the unexpected is interesting.",
+    "choices": [
+      { "label": "True.", "next": "thanks" }
+    ]
+  },
+  "learn": {
+    "face": "happy",
+    "text": "Learning something new feels good. What was it?",
+    "choices": [
+      { "label": "Something practical.", "next": "practical" },
+      { "label": "Just trivia.", "next": "trivia" }
+    ]
+  },
+  "practical": {
+    "face": "neutral",
+    "text": "Practical knowledge is useful. Keep collecting it.",
+    "choices": [
+      { "label": "Will do.", "next": "thanks" }
+    ]
+  },
+  "trivia": {
+    "face": "giggle",
+    "text": "Trivia is fun. Share it sometime?",
+    "choices": [
+      { "label": "Sure.", "next": "thanks" }
+    ]
+  },
+  "tired": {
+    "face": "neutral",
+    "text": "You seem tired. What would help?",
+    "choices": [
+      { "label": "I need a short break.", "next": "rest" },
+      { "label": "Tell me something fun.", "next": "fun" },
+      { "label": "Just quiet company.", "next": "quiet" },
+      { "label": "Matcha soda?", "next": "matcha" }
+    ]
+  },
+  "rest": {
+    "face": "affectionate",
+    "text": "Here, matcha soda. We can just sit quietly. No need to talk.",
+    "choices": [
+      { "label": "Thank you.", "next": "thanks" },
+      { "label": "Stay?", "next": "stay" }
+    ]
+  },
+  "stay": {
+    "face": "bashful",
+    "text": "...Okay. I’ll stay.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "quiet": {
+    "face": "affectionate",
+    "text": "Quiet is good. I like quiet with you.",
+    "choices": [
+      { "label": "Same.", "next": "thanks" }
+    ]
+  },
+  "matcha": {
+    "face": "happy",
+    "text": "I have some. Here. It’s good for when you’re tired.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" }
+    ]
+  },
+  "fun": {
+    "face": "giggle",
+    "text": "If we had a free day... where would you want to go?",
+    "choices": [
+      { "label": "The beach", "next": "beach" },
+      { "label": "The mountains", "next": "mountains" },
+      { "label": "An old castle", "next": "castle" },
+      { "label": "A quiet bookstore", "next": "bookstore" }
+    ]
+  },
+  "beach": {
+    "face": "happy",
+    "text": "I’d like that. Maybe we could see an old castle on the way.",
+    "choices": [
+      { "label": "Come with me.", "next": "come_along" },
+      { "label": "Sounds good.", "next": "trip" }
+    ]
+  },
+  "mountains": {
+    "face": "happy",
+    "text": "Mountains are peaceful. I could read there.",
+    "choices": [
+      { "label": "Come with me.", "next": "come_along" },
+      { "label": "Yeah.", "next": "trip" }
+    ]
+  },
+  "castle": {
+    "face": "surprised",
+    "text": "A castle...? Yes. I want to go. History feels closer there.",
+    "choices": [
+      { "label": "Let’s plan it.", "next": "come_along" }
+    ]
+  },
+  "bookstore": {
+    "face": "happy",
+    "text": "Perfect. Quiet, full of books... I could stay all day.",
+    "choices": [
+      { "label": "Me too.", "next": "thanks" }
+    ]
+  },
+  "come_along": {
+    "face": "bashful",
+    "text": "...If you want me there. I won’t get in the way.",
+    "choices": [
+      { "label": "I want you there.", "next": "trip" }
+    ]
+  },
+  "trip": {
+    "face": "happy",
+    "text": "I’d like that. Maybe we could see an old castle on the way.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  },
+  "praise": {
+    "face": "bashful",
+    "text": "...Don’t stare. I don’t know how to answer that.",
+    "choices": [
+      { "label": "I mean it!", "next": "mean_it" },
+      { "label": "Okay, new topic.", "next": "fun" },
+      { "label": "You’re cute when you’re quiet.", "next": "cute" }
+    ]
+  },
+  "mean_it": {
+    "face": "bashful",
+    "text": "...Thank you. That’s... enough.",
+    "choices": [
+      { "label": "Okay.", "next": "thanks" }
+    ]
+  },
+  "cute": {
+    "face": "bashful",
+    "text": "S-stop... That’s not fair.",
+    "choices": [
+      { "label": "Sorry.", "next": "thanks" }
+    ]
+  },
+  "read": {
+    "face": "happy",
+    "text": "What was it about? Can you tell me a little?",
+    "choices": [
+      { "label": "History stuff.", "next": "history" },
+      { "label": "Just a novel.", "next": "fiction" },
+      { "label": "I’ll show you later.", "next": "thanks" }
+    ]
+  },
+  "sit": {
+    "face": "affectionate",
+    "text": "...Okay. We can sit. I don’t mind.",
+    "choices": [
+      { "label": "Thanks.", "next": "thanks" },
+      { "label": "This is nice.", "next": "nice" }
+    ]
+  },
+  "nice": {
+    "face": "bashful",
+    "text": "...Yeah. It is.",
+    "choices": [
+      { "label": "Mm.", "next": "thanks" }
+    ]
+  },
+  "thanks": {
+    "face": "affectionate",
+    "text": "I’m glad I could help. Come talk to me again. Anytime is fine.",
+    "choices": [
+      { "label": "Start over", "next": "start" }
+    ]
+  }
+}

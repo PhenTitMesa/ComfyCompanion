@@ -3,20 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title> ComfyCompanion Alpha </title>
+  <title> ComfyCompanion Beta </title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Shantell+Sans:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="navbar">
-    <a class="nav-brand" href="#index.html">ComfyCompanion</a>
+  <a class="nav-brand" href="#index.html" aria-label="ComfyCompanion">
+    <img class="brand-full" src="assets/brand.svg" alt="">
+    <img class="brand-mark" src="assets/favicon.svg" alt="">
+  </a>
     <div class="nav-right">
       <nav>
         <a class="nav-link" href="#characters">Characters</a>
         <a class="nav-link" href="#chat">Chat</a>
         <a class="nav-link" href="#more">More</a>
       </nav>
-      <button id="theme" type="button" aria-label="Switch to dark mode">🌙</button>
+      <button id="theme" type="button" aria-label="Switch to dark mode">
+        <img src="assets/dark-mode.svg" alt="" width="24" height="24" style="display: block">
+      </button>
     </div>
   </header>
 
@@ -36,24 +42,24 @@
           <img src="assets/agnes_tachyon/highlight.png" alt="agnes_tachyon" width="600" height="750">
           <span> Agnes <br> Tachyon </span>
         </button>
-        <button disabled class="card" data-name="Hori Kyoko" aria-pressed="false">
-          <div class="photo">Coming soon</div>
+        <button class="card" data-id="hori_kyoko" data-name="Hori Kyoko" aria-pressed="false">
+          <img src="assets/hori_kyoko/highlight.png" alt="Hori Kyoko" width="600" height="750">
           <span> Hori <br> Kyoko </span>
         </button>
-        <button disabled class="card" data-name="Natsuki" aria-pressed="false">
-          <div class="photo">Coming soon</div>
+        <button class="card" data-id="natsuki" data-name="Natsuki" aria-pressed="false">
+          <img src="assets/natsuki/highlight.png" alt="Natsuki" width="600" height="750">
           <span> Natsuki </span>
         </button>
-        <button disabled class="card" data-name="Horikita Suzune" aria-pressed="false">
-          <div class="photo">Coming soon</div>
+        <button class="card" data-id="horikita_suzune" data-name="Horikita Suzune" aria-pressed="false">
+          <img src="assets/horikita_suzune/highlight.png" alt="Horikita Suzune" width="600" height="750">
           <span> Horikita <br> Suzune </span>
         </button>
-        <button disabled class="card" data-name="Nakano Miku" aria-pressed="false">
-          <div class="photo">Coming soon</div>
+        <button class="card" data-id="nakano_miku" data-name="Nakano Miku" aria-pressed="false">
+          <img src="assets/nakano_miku/highlight.png" alt="Nakano Miku" width="600" height="750">
           <span> Nakano <br> Miku </span>
         </button>
-        <button disabled class="card" data-name="Kaori Miyazono" aria-pressed="false">
-          <div class="photo">Coming soon</div>
+        <button class="card" data-id="kaori_miyazono" data-name="Kaori Miyazono" aria-pressed="false">
+          <img src="assets/kaori_miyazono/highlight.png" alt="Kaori Miyazono" width="600" height="750">
           <span> Kaori <br> Miyazono</span>
         </button>
       </div>
@@ -64,7 +70,7 @@
       <div class="stage">
         <img class="sprite" src="assets/kurumi_tokisaki/neutral.png" alt="Kurumi Tokisaki">
         <div class="dialogue">
-          <div id="choices"></div>
+        <div id="choices"></div>
           <span id="speaker">Kurumi Tokisaki</span>
           <div class="textbox"><p id="line" aria-live="polite"></p></div>
         </div>
@@ -73,8 +79,9 @@
   </main>
 
   <footer id="more">
-    <p>ComfyCompanion is a personal use programmed chat algorithm following with passion for immersion.</p>
-    <p>© 2026 ComfyCompanion</p>
+    <p>
+      ComfyCompanion is a personal side-project programmed with chat array data. <br> This project will not go for any form of monetization.</p>
+    <a href="https://github.com/PhenTitMesa/ComfyCompanion" target="_blank" rel="noopener noreferrer" class="repo-link"> Visit the repo here.</a>
   </footer>
   <script src="app.js"></script>
 </body>
