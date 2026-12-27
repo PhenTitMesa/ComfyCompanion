@@ -99,3 +99,8 @@ const navbar = $('.navbar');
 const placeNav = () => navbar.classList.toggle('floating', window.scrollY > 90);
 window.addEventListener('scroll', placeNav, { passive: true });
 placeNav();
+
+// PWA support
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
